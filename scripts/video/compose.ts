@@ -121,7 +121,7 @@ export async function compose(film: string, cues: Cue[], seconds: number, work: 
     '-filter_complex', `[0:v]pad=1920:1080:0:0:color=0x14233b[base];[1:v]fps=${FRAME_RATE},format=yuv420p[strip];[base][strip]overlay=0:${FILMED.height}:shortest=0:eof_action=repeat[v];[2:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]`,
     '-map', '[v]', '-map', '[a]', '-t', seconds.toFixed(3), '-r', String(FRAME_RATE),
     '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-c:a', 'aac', '-b:a', '160k', '-ac', '2', '-movflags', '+faststart',
-    '-metadata', 'title=Tarnfield Underwriting Intelligence', '-metadata', 'comment=Narration generated with the Kokoro speech model.', output,
+    '-metadata', 'title=Tarnfield Underwriting Intelligence', '-metadata', 'comment=Narration generated locally with Chatterbox TTS voice cloning (AI-generated narration).', output,
   );
   return captions;
 }
