@@ -1,0 +1,42 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tarnfield-underwriting",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "ai": { "binding": "AI" },
+  "durable_objects": {
+    "bindings": [
+      { "name": "WORKSPACE", "class_name": "Workspace" },
+      { "name": "POLICY_SYSTEM", "class_name": "PolicySystem" }
+    ]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Workspace", "PolicySystem"] }],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "tarnfield-underwriting",
+      "database_id": "9ba6f9dd-771c-4b1e-827a-09ca3e4aad8e",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "ratelimits": [
+    { "name": "API_LIMITER", "namespace_id": "7410", "simple": { "limit": 300, "period": 60 } },
+    { "name": "NEW_WORKSPACE_LIMITER", "namespace_id": "7411", "simple": { "limit": 20, "period": 60 } }
+  ],
+  "vars": {
+    "AI_DAILY_LIMIT_NEURONS": "9000",
+    "AI_NETWORK_LIMIT_NEURONS": "5000",
+    "AI_WORKSPACE_LIMIT_NEURONS": "2500",
+    "AI_MODE": "workers-ai"
+  },
+  // The app writes its own log lines, without personal data. Cloudflare's line for every request would hold the visitor's address.
+  "observability": { "enabled": true, "redact_query_string": true, "logs": { "enabled": true, "invocation_logs": false } }
+}

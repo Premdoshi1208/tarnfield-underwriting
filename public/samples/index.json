@@ -1,0 +1,1357 @@
+[
+ {
+  "id": "complete",
+  "title": "Complete submission",
+  "description": "Everything an underwriter needs, inside standard authority.",
+  "insured": "Kestner Lighting Works, Inc.",
+  "broker": "Bramwell & Oake Insurance",
+  "email": {
+   "from": "tessa.lindahl@bramwelloake.example",
+   "fromName": "Tessa Lindahl",
+   "company": "Bramwell & Oake Insurance",
+   "subject": "Kestner Lighting Works, submission for 5/1/2027",
+   "body": "Hi Tarnfield team,\n\nKestner Lighting is one of my favorite accounts and I hope it becomes one of yours. They assemble LED fixtures for schools and offices in St. Cloud, with a finished goods building in Sioux Falls. No losses in five years.\n\nThe application, schedule and loss runs are attached. The schedule is a CSV because it comes straight out of their asset system. Total insured value is $9.63M.\n\nTwo things that are not on the forms:\n\n- They have signed a lease on a 14,000 square foot overflow warehouse in Brookings, South Dakota. It is empty for now and not part of this request. We would add it by endorsement once stock moves in, probably about $400,000 of contents.\n- They stopped selling battery backup units in 2025 after a supplier change. A few hundred are still out in the field.\n\nPaul Kestner is easy to reach if you would like to talk to him directly.\n\nThanks so much,\nTessa\n\nTessa Lindahl\nBramwell & Oake Insurance, Minneapolis, MN\n612-555-0172"
+  },
+  "files": [
+   {
+    "filename": "Kestner application.pdf",
+    "mime": "application/pdf",
+    "bytes": 6246,
+    "url": "/samples/complete/kestner-application.pdf"
+   },
+   {
+    "filename": "kestner_locations_export.csv",
+    "mime": "text/csv",
+    "bytes": 639,
+    "url": "/samples/complete/kestner-locations-export.csv"
+   },
+   {
+    "filename": "Kestner loss run.pdf",
+    "mime": "application/pdf",
+    "bytes": 1759,
+    "url": "/samples/complete/kestner-loss-run.pdf"
+   }
+  ],
+  "zipUrl": "/samples/tarnfield-sample-complete.zip",
+  "scenario": {
+   "id": "kestner-lighting-works",
+   "ref": "SUB-10488",
+   "insured": {
+    "legalName": "Kestner Lighting Works, Inc.",
+    "street": "1150 Quarry Park Avenue",
+    "city": "St. Cloud",
+    "state": "MN",
+    "zip": "56301",
+    "entity": "Corporation",
+    "yearEstablished": 2001,
+    "naics": "335132",
+    "industry": "Lighting fixture assembly",
+    "operations": "Assembles LED light fixtures for schools, offices and warehouses from purchased housings, drivers and circuit boards. UL listed products sold under its own brand. No glass work, plating or battery manufacturing.",
+    "revenue": 17200000,
+    "payroll": 5100000,
+    "employees": 88,
+    "contact": "Paul Kestner",
+    "contactTitle": "President"
+   },
+   "broker": {
+    "company": "Bramwell & Oake Insurance",
+    "contact": "Tessa Lindahl",
+    "email": "tessa.lindahl@bramwelloake.example",
+    "city": "Minneapolis, MN"
+   },
+   "coverage": {
+    "lines": [
+     "Commercial Property",
+     "General Liability"
+    ],
+    "effective": "2027-05-01",
+    "expiration": "2028-05-01",
+    "valuation": "Replacement cost",
+    "deductible": 10000,
+    "glOccurrence": 1000000,
+    "glAggregate": 2000000,
+    "currentCarrier": "Tamarack Rowe Insurance Company"
+   },
+   "locations": [
+    {
+     "name": "St. Cloud assembly plant",
+     "street": "1150 Quarry Park Avenue",
+     "city": "St. Cloud",
+     "state": "MN",
+     "zip": "56301",
+     "building": 3050000,
+     "contents": 2400000,
+     "businessIncome": 1000000,
+     "construction": "Masonry non-combustible",
+     "isoClass": 4,
+     "yearBuilt": 2005,
+     "roofYear": 2021,
+     "stories": 1,
+     "squareFeet": 26500,
+     "occupancy": "LED fixture assembly and testing",
+     "sprinklers": "Yes",
+     "alarm": "Central station",
+     "floodZone": "X"
+    },
+    {
+     "name": "Sioux Falls distribution building",
+     "street": "4400 North Westport Place",
+     "city": "Sioux Falls",
+     "state": "SD",
+     "zip": "57107",
+     "building": 1650000,
+     "contents": 1130000,
+     "businessIncome": 400000,
+     "construction": "Non-combustible",
+     "isoClass": 3,
+     "yearBuilt": 2016,
+     "roofYear": 2016,
+     "stories": 1,
+     "squareFeet": 15500,
+     "occupancy": "Finished goods warehouse",
+     "sprinklers": "Yes",
+     "alarm": "Central station",
+     "floodZone": "X"
+    }
+   ],
+   "email": {
+    "subject": "Kestner Lighting Works, submission for 5/1/2027",
+    "body": "Hi Tarnfield team,\n\nKestner Lighting is one of my favorite accounts and I hope it becomes one of yours. They assemble LED fixtures for schools and offices in St. Cloud, with a finished goods building in Sioux Falls. No losses in five years.\n\nThe application, schedule and loss runs are attached. The schedule is a CSV because it comes straight out of their asset system. Total insured value is $9.63M.\n\nTwo things that are not on the forms:\n\n- They have signed a lease on a 14,000 square foot overflow warehouse in Brookings, South Dakota. It is empty for now and not part of this request. We would add it by endorsement once stock moves in, probably about $400,000 of contents.\n- They stopped selling battery backup units in 2025 after a supplier change. A few hundred are still out in the field.\n\nPaul Kestner is easy to reach if you would like to talk to him directly.\n\nThanks so much,\nTessa\n\nTessa Lindahl\nBramwell & Oake Insurance, Minneapolis, MN\n612-555-0172"
+   },
+   "application": {
+    "layout": "tarnfield",
+    "filename": "Kestner application.pdf",
+    "signedDate": "2026-12-17",
+    "signedBy": "Paul Kestner"
+   },
+   "schedule": {
+    "format": "csv",
+    "layout": "compact",
+    "filename": "kestner_locations_export.csv",
+    "printedTotal": 9360000
+   },
+   "lossRuns": [
+    {
+     "carrier": "Tamarack Rowe Insurance Company",
+     "policyNumber": "TR-CMP-884120",
+     "from": "2022-05-01",
+     "to": "2027-05-01",
+     "valuation": "2026-12-11",
+     "layout": "compact",
+     "filename": "Kestner loss run.pdf",
+     "claims": []
+    }
+   ],
+   "supporting": [],
+   "history": {
+    "received": {
+     "daysAgo": 1,
+     "time": "15:42"
+    },
+    "status": "received",
+    "assistantId": "priya.raman",
+    "underwriterId": null
+   },
+   "expected": {
+    "action": "quote_review",
+    "issueCodes": [
+     "schedule_total_error"
+    ],
+    "rulesTriggered": [],
+    "tiv": 9630000,
+    "locationCount": 2,
+    "claimCount": 0,
+    "docClasses": [
+     "application",
+     "schedule_of_values",
+     "loss_run"
+    ],
+    "facts": {
+     "named_insured": "Kestner Lighting Works, Inc.",
+     "entity_type": "Corporation",
+     "year_established": 2001,
+     "naics": "335132",
+     "annual_revenue": 17200000,
+     "annual_payroll": 5100000,
+     "employees": 88,
+     "broker_company": "Bramwell & Oake Insurance",
+     "broker_contact": "Tessa Lindahl",
+     "broker_email": "tessa.lindahl@bramwelloake.example",
+     "effective_date": "2027-05-01",
+     "expiration_date": "2028-05-01",
+     "property_valuation": "Replacement cost",
+     "property_deductible": 10000,
+     "gl_each_occurrence": 1000000,
+     "gl_general_aggregate": 2000000,
+     "current_carrier": "Tamarack Rowe Insurance Company",
+     "declared_tiv": 9630000,
+     "declared_location_count": 2,
+     "application_signed_date": "2026-12-17"
+    }
+   }
+  }
+ },
+ {
+  "id": "missing-losses",
+  "title": "Missing loss history",
+  "description": "The loss runs do not cover five years, so a broker request is needed.",
+  "insured": "Orrin Cold Storage, Inc.",
+  "broker": "Pike & Alder Insurance Services",
+  "email": {
+   "from": "marisol.vega@pikealder.example",
+   "fromName": "Marisol Vega",
+   "company": "Pike & Alder Insurance Services",
+   "subject": "Orrin Cold Storage - refrigerated warehouses, 4/1/2027",
+   "body": "Hello Tarnfield team,\n\nI have a good one for you. Orrin Cold Storage runs two public refrigerated warehouses, Rockford and Green Bay, and stores mostly cheese, butter and frozen vegetables for food companies around the region. Third generation, very hands on, and the kind of people who still answer their own phone.\n\nThey have been with Northlight since 2024 and the relationship is fine, but Northlight is pulling back from cold storage in the Midwest. So this one is really going to move. Peter Orrin would like everything in place for April 1, 2027.\n\nAttached are the application, the statement of values and the loss runs. Values are $14.2 million across the two buildings.\n\nIf Rockford looks expensive for a 1989 building, that is because of the dock and office section they added in 2016.\n\nI think you have everything, but shout if not.\n\nMarisol\n\nMarisol Vega\nCommercial Lines Producer\nPike & Alder Insurance Services, Chicago, IL\n312-555-0164"
+  },
+  "files": [
+   {
+    "filename": "Orrin Cold Storage application.pdf",
+    "mime": "application/pdf",
+    "bytes": 6643,
+    "url": "/samples/missing-losses/orrin-cold-storage-application.pdf"
+   },
+   {
+    "filename": "Orrin statement of values.xlsx",
+    "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 8235,
+    "url": "/samples/missing-losses/orrin-statement-of-values.xlsx"
+   },
+   {
+    "filename": "Orrin loss runs.pdf",
+    "mime": "application/pdf",
+    "bytes": 1896,
+    "url": "/samples/missing-losses/orrin-loss-runs.pdf"
+   }
+  ],
+  "zipUrl": "/samples/tarnfield-sample-missing-losses.zip",
+  "scenario": {
+   "id": "orrin-cold-storage",
+   "ref": "SUB-10479",
+   "featured": "Missing information",
+   "insured": {
+    "legalName": "Orrin Cold Storage, Inc.",
+    "street": "4120 Kishwaukee Dock Road",
+    "city": "Rockford",
+    "state": "IL",
+    "zip": "61109",
+    "entity": "Corporation",
+    "yearEstablished": 1968,
+    "naics": "493120",
+    "industry": "Refrigerated warehousing",
+    "operations": "Public refrigerated and frozen warehousing for regional food producers, mainly cheese, butter and frozen vegetables. Blast freezing and cross-docking. No food processing.",
+    "revenue": 9800000,
+    "payroll": 3200000,
+    "employees": 58,
+    "contact": "Peter Orrin",
+    "contactTitle": "President"
+   },
+   "broker": {
+    "company": "Pike & Alder Insurance Services",
+    "contact": "Marisol Vega",
+    "email": "marisol.vega@pikealder.example",
+    "city": "Chicago, IL"
+   },
+   "coverage": {
+    "lines": [
+     "Commercial Property",
+     "General Liability"
+    ],
+    "effective": "2027-04-01",
+    "expiration": "2028-04-01",
+    "valuation": "Replacement cost",
+    "deductible": 25000,
+    "glOccurrence": 1000000,
+    "glAggregate": 2000000,
+    "currentCarrier": "Northlight Casualty Company"
+   },
+   "hazards": {
+    "insulated_panels": "Yes. Insulated metal panels with a foam core in the freezers and coolers. Core material and fire rating not stated."
+   },
+   "locations": [
+    {
+     "name": "Rockford",
+     "street": "4120 Kishwaukee Dock Road",
+     "city": "Rockford",
+     "state": "IL",
+     "zip": "61109",
+     "building": 5200000,
+     "contents": 2100000,
+     "businessIncome": 1300000,
+     "construction": "Non-combustible, insulated metal panels",
+     "isoClass": 3,
+     "yearBuilt": 1989,
+     "roofYear": 2016,
+     "stories": 1,
+     "squareFeet": 27500,
+     "occupancy": "Frozen and refrigerated food storage",
+     "sprinklers": null,
+     "alarm": "Central station",
+     "floodZone": "X"
+    },
+    {
+     "name": "Green Bay",
+     "street": "1865 Ashland Freight Avenue",
+     "city": "Green Bay",
+     "state": "WI",
+     "zip": "54304",
+     "building": 3400000,
+     "contents": 1350000,
+     "businessIncome": 850000,
+     "construction": "Non-combustible, insulated metal panels",
+     "isoClass": 3,
+     "yearBuilt": 1997,
+     "roofYear": 2019,
+     "stories": 1,
+     "squareFeet": 18000,
+     "occupancy": "Refrigerated cheese and butter storage",
+     "sprinklers": "Yes",
+     "alarm": "Central station",
+     "floodZone": "X"
+    }
+   ],
+   "email": {
+    "subject": "Orrin Cold Storage - refrigerated warehouses, 4/1/2027",
+    "body": "Hello Tarnfield team,\n\nI have a good one for you. Orrin Cold Storage runs two public refrigerated warehouses, Rockford and Green Bay, and stores mostly cheese, butter and frozen vegetables for food companies around the region. Third generation, very hands on, and the kind of people who still answer their own phone.\n\nThey have been with Northlight since 2024 and the relationship is fine, but Northlight is pulling back from cold storage in the Midwest. So this one is really going to move. Peter Orrin would like everything in place for April 1, 2027.\n\nAttached are the application, the statement of values and the loss runs. Values are $14.2 million across the two buildings.\n\nIf Rockford looks expensive for a 1989 building, that is because of the dock and office section they added in 2016.\n\nI think you have everything, but shout if not.\n\nMarisol\n\nMarisol Vega\nCommercial Lines Producer\nPike & Alder Insurance Services, Chicago, IL\n312-555-0164"
+   },
+   "application": {
+    "layout": "tarnfield",
+    "filename": "Orrin Cold Storage application.pdf",
+    "blank": [
+     "refrigeration_protection"
+    ],
+    "signedDate": "2026-12-14",
+    "signedBy": "Peter Orrin"
+   },
+   "schedule": {
+    "format": "xlsx",
+    "layout": "standard",
+    "filename": "Orrin statement of values.xlsx"
+   },
+   "lossRuns": [
+    {
+     "carrier": "Larkmoor Casualty Company",
+     "policyNumber": "LCP-0093318",
+     "from": "2021-04-01",
+     "to": "2024-04-01",
+     "valuation": "2026-11-19",
+     "layout": "statement",
+     "filename": "Orrin loss runs.pdf",
+     "claims": []
+    }
+   ],
+   "supporting": [],
+   "reply": {
+    "body": "Hi again,\n\nSorry about the gaps. Here is everything you asked for.\n\n1. Loss run from Northlight Casualty, who has had the account since April 2024. One small spoilage claim, closed.\n2. Refrigeration certificate from the contractor that looks after both buildings. It covers ammonia detection, automatic shut-off, the maintenance contract and the panels, which are FM Approved with a PIR core.\n3. Sprinklers. Rockford is fully sprinklered, freezers and dock included. The blank cell on the schedule was my mistake.\n\nLet me know if anything else is open.\n\nMarisol",
+    "lossRuns": [
+     {
+      "carrier": "Northlight Casualty Company",
+      "policyNumber": "NLC-5520817",
+      "from": "2024-04-01",
+      "to": "2026-12-05",
+      "valuation": "2026-12-05",
+      "layout": "compact",
+      "filename": "Orrin Northlight loss run.pdf",
+      "claims": [
+       {
+        "number": "NL-25-30762",
+        "date": "2025-07-22",
+        "line": "Property",
+        "description": "Product spoilage after compressor failure, Green Bay",
+        "paid": 18400,
+        "reserved": 0,
+        "status": "Closed"
+       }
+      ]
+     }
+    ],
+    "supporting": [
+     {
+      "kind": "refrigeration_certificate",
+      "filename": "Orrin refrigeration certificate.pdf",
+      "title": "Refrigeration system certificate",
+      "issuer": "Kettle Moraine Refrigeration Service, Inc.",
+      "date": "2026-12-17",
+      "blocks": [
+       {
+        "type": "paragraph",
+        "text": "This certificate covers the refrigerated warehouses operated by Orrin Cold Storage, Inc. in Rockford, Illinois and Green Bay, Wisconsin."
+       },
+       {
+        "type": "fields",
+        "rows": [
+         [
+          "Refrigerant",
+          "Ammonia, 6,200 pounds at Rockford and 3,900 pounds at Green Bay"
+         ],
+         [
+          "Leak detection",
+          "Fixed ammonia detectors in engine rooms, freezers and docks, tested twice a year"
+         ],
+         [
+          "Automatic shut-off",
+          "Yes. Detectors close the main liquid valve and stop the compressors"
+         ],
+         [
+          "Maintenance contract",
+          "In force with Kettle Moraine Refrigeration Service, monthly visits"
+         ],
+         [
+          "Insulated panels",
+          "FM Approved panels with polyisocyanurate (PIR) core in both buildings"
+         ],
+         [
+          "Automatic sprinklers",
+          "Rockford fully sprinklered. Green Bay fully sprinklered. Dry-pipe systems"
+         ]
+        ]
+       },
+       {
+        "type": "paragraph",
+        "text": "Both systems were in good working order at our last visit and no repairs are outstanding."
+       }
+      ]
+     }
+    ]
+   },
+   "history": {
+    "received": {
+     "daysAgo": 3,
+     "time": "10:47"
+    },
+    "status": "needs_info",
+    "assistantId": "priya.raman",
+    "underwriterId": "daniel.okafor"
+   },
+   "expected": {
+    "action": "request_information",
+    "issueCodes": [
+     "loss_runs_incomplete",
+     "refrigeration_protection_missing",
+     "sprinkler_status_missing"
+    ],
+    "rulesTriggered": [
+     "AE-02",
+     "PR-05",
+     "PR-08",
+     "LH-01"
+    ],
+    "tiv": 14200000,
+    "locationCount": 2,
+    "claimCount": 0,
+    "docClasses": [
+     "application",
+     "schedule_of_values",
+     "loss_run"
+    ],
+    "afterReply": {
+     "action": "quote_review",
+     "issueCodes": [],
+     "rulesTriggered": [
+      "AE-02"
+     ],
+     "tiv": 14200000
+    },
+    "facts": {
+     "named_insured": "Orrin Cold Storage, Inc.",
+     "entity_type": "Corporation",
+     "year_established": 1968,
+     "naics": "493120",
+     "annual_revenue": 9800000,
+     "annual_payroll": 3200000,
+     "employees": 58,
+     "broker_company": "Pike & Alder Insurance Services",
+     "broker_contact": "Marisol Vega",
+     "broker_email": "marisol.vega@pikealder.example",
+     "effective_date": "2027-04-01",
+     "expiration_date": "2028-04-01",
+     "property_valuation": "Replacement cost",
+     "property_deductible": 25000,
+     "gl_each_occurrence": 1000000,
+     "gl_general_aggregate": 2000000,
+     "current_carrier": "Northlight Casualty Company",
+     "declared_tiv": 14200000,
+     "declared_location_count": 2,
+     "application_signed_date": "2026-12-14",
+     "refrigeration_protection": null
+    }
+   }
+  }
+ },
+ {
+  "id": "value-mismatch",
+  "title": "Values that do not reconcile",
+  "description": "The application and the schedule of values disagree.",
+  "insured": "Palouse Valley Veterinary Group, P.C.",
+  "broker": "Kestrel Basin Insurance",
+  "email": {
+   "from": "wade@kestrelbasin.example",
+   "fromName": "Wade Hollister",
+   "company": "Kestrel Basin Insurance",
+   "subject": "Palouse Valley Veterinary Group, property and GL",
+   "body": "Good morning,\n\nI would like to get a quote on Palouse Valley Veterinary Group. Four clinics, two in eastern Washington and two across the line in Idaho. Dogs, cats and horses mostly.\n\nDr. Marlowe started the practice in 1998 and still runs it with three partners. The Pallister policy is up on May 1, 2027. Service there has slipped since their claims office moved, and that is the whole reason we are shopping.\n\nTotal values are $7.65 million. There was one claim in five years, a dog bite in the Moscow waiting room. They keep the big dogs in a separate room now.\n\nProfessional liability is with their association program, so all I need from you is property and general liability.\n\nApplication, schedule and loss runs are attached.\n\nWade Hollister\nKestrel Basin Insurance, Boise\n208-555-0119"
+  },
+  "files": [
+   {
+    "filename": "Veterinary group application.pdf",
+    "mime": "application/pdf",
+    "bytes": 6309,
+    "url": "/samples/value-mismatch/veterinary-group-application.pdf"
+   },
+   {
+    "filename": "Palouse Valley clinics.xlsx",
+    "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 8162,
+    "url": "/samples/value-mismatch/palouse-valley-clinics.xlsx"
+   },
+   {
+    "filename": "Palouse Valley loss runs.pdf",
+    "mime": "application/pdf",
+    "bytes": 2865,
+    "url": "/samples/value-mismatch/palouse-valley-loss-runs.pdf"
+   }
+  ],
+  "zipUrl": "/samples/tarnfield-sample-value-mismatch.zip",
+  "scenario": {
+   "id": "palouse-valley-veterinary",
+   "ref": "SUB-10485",
+   "insured": {
+    "legalName": "Palouse Valley Veterinary Group, P.C.",
+    "street": "1320 Grand Meadow Way",
+    "city": "Pullman",
+    "state": "WA",
+    "zip": "99163",
+    "entity": "Professional corporation",
+    "yearEstablished": 1998,
+    "naics": "541940",
+    "industry": "Veterinary clinics",
+    "operations": "Four veterinary clinics for small animals and horses, with surgery, dental and imaging services. Overnight boarding at Pullman only.",
+    "revenue": 11400000,
+    "payroll": 5200000,
+    "employees": 76,
+    "contact": "Dr. Helen Marlowe",
+    "contactTitle": "Managing Partner"
+   },
+   "broker": {
+    "company": "Kestrel Basin Insurance",
+    "contact": "Wade Hollister",
+    "email": "wade@kestrelbasin.example",
+    "city": "Boise, ID"
+   },
+   "coverage": {
+    "lines": [
+     "Commercial Property",
+     "General Liability"
+    ],
+    "effective": "2027-05-01",
+    "expiration": "2028-05-01",
+    "valuation": "Replacement cost",
+    "deductible": 5000,
+    "glOccurrence": 1000000,
+    "glAggregate": 2000000,
+    "currentCarrier": "Pallister Indemnity Company"
+   },
+   "locations": [
+    {
+     "name": "Pullman hospital",
+     "street": "1320 Grand Meadow Way",
+     "city": "Pullman",
+     "state": "WA",
+     "zip": "99163",
+     "building": 1750000,
+     "contents": 750000,
+     "businessIncome": 400000,
+     "construction": "Masonry non-combustible",
+     "isoClass": 4,
+     "yearBuilt": 2007,
+     "roofYear": 2007,
+     "stories": 1,
+     "squareFeet": 6400,
+     "occupancy": "Veterinary hospital and boarding",
+     "sprinklers": "Yes",
+     "alarm": "Central station",
+     "floodZone": "X"
+    },
+    {
+     "name": "Moscow clinic",
+     "street": "884 Paradise Creek Street",
+     "city": "Moscow",
+     "state": "ID",
+     "zip": "83843",
+     "building": 1300000,
+     "contents": 500000,
+     "businessIncome": 300000,
+     "construction": "Joisted masonry",
+     "isoClass": 2,
+     "yearBuilt": 1988,
+     "roofYear": 2012,
+     "stories": 1,
+     "squareFeet": 4900,
+     "occupancy": "Veterinary clinic",
+     "sprinklers": "No",
+     "alarm": "Central station",
+     "floodZone": "X"
+    },
+    {
+     "name": "Lewiston clinic",
+     "street": "2015 Thain Orchard Road",
+     "city": "Lewiston",
+     "state": "ID",
+     "zip": "83501",
+     "building": 1050000,
+     "contents": 420000,
+     "businessIncome": 230000,
+     "construction": "Frame",
+     "isoClass": 1,
+     "yearBuilt": 2001,
+     "roofYear": 2016,
+     "stories": 1,
+     "squareFeet": 4000,
+     "occupancy": "Veterinary clinic",
+     "sprinklers": "No",
+     "alarm": "Central station",
+     "floodZone": "X"
+    },
+    {
+     "name": "Colfax large animal clinic",
+     "street": "71 Palouse River Lane",
+     "city": "Colfax",
+     "state": "WA",
+     "zip": "99111",
+     "building": 600000,
+     "contents": 230000,
+     "businessIncome": 120000,
+     "construction": "Frame",
+     "isoClass": 1,
+     "yearBuilt": 1994,
+     "roofYear": 2011,
+     "stories": 1,
+     "squareFeet": 2400,
+     "occupancy": "Large animal clinic and treatment barn",
+     "sprinklers": "No",
+     "alarm": "Local",
+     "floodZone": "X"
+    }
+   ],
+   "email": {
+    "subject": "Palouse Valley Veterinary Group, property and GL",
+    "body": "Good morning,\n\nI would like to get a quote on Palouse Valley Veterinary Group. Four clinics, two in eastern Washington and two across the line in Idaho. Dogs, cats and horses mostly.\n\nDr. Marlowe started the practice in 1998 and still runs it with three partners. The Pallister policy is up on May 1, 2027. Service there has slipped since their claims office moved, and that is the whole reason we are shopping.\n\nTotal values are $7.65 million. There was one claim in five years, a dog bite in the Moscow waiting room. They keep the big dogs in a separate room now.\n\nProfessional liability is with their association program, so all I need from you is property and general liability.\n\nApplication, schedule and loss runs are attached.\n\nWade Hollister\nKestrel Basin Insurance, Boise\n208-555-0119"
+   },
+   "application": {
+    "layout": "tarnfield",
+    "filename": "Veterinary group application.pdf",
+    "printedInsuredName": "Marlowe Family Holdings, LLC",
+    "signedDate": "2026-12-14",
+    "signedBy": "Helen Marlowe"
+   },
+   "schedule": {
+    "format": "xlsx",
+    "layout": "compact",
+    "filename": "Palouse Valley clinics.xlsx"
+   },
+   "lossRuns": [
+    {
+     "carrier": "Pallister Indemnity Company",
+     "policyNumber": "PIC-BOP-271905",
+     "from": "2022-05-01",
+     "to": "2027-05-01",
+     "valuation": "2026-12-07",
+     "layout": "statement",
+     "filename": "Palouse Valley loss runs.pdf",
+     "claims": [
+      {
+       "number": "PI-24-60318",
+       "date": "2024-01-18",
+       "line": "General Liability",
+       "description": "Dog bite to visitor in waiting room, Moscow",
+       "paid": 11700,
+       "reserved": 0,
+       "status": "Closed"
+      }
+     ]
+    }
+   ],
+   "supporting": [],
+   "reply": {
+    "body": "You are right to ask.\n\nMarlowe Family Holdings, LLC is the company that owns the buildings. Dr. Marlowe filled in the application with that name out of habit. The business you are insuring is Palouse Valley Veterinary Group, P.C., and that should be the first named insured. The holding company only needs to be listed as building owner.\n\nA corrected application is attached, signed by Dr. Marlowe. Nothing else changed.\n\nWade",
+    "application": {
+     "layout": "tarnfield",
+     "filename": "Palouse Valley application corrected.pdf",
+     "signedDate": "2026-12-29",
+     "signedBy": "Helen Marlowe"
+    }
+   },
+   "history": {
+    "received": {
+     "daysAgo": 1,
+     "time": "09:21"
+    },
+    "status": "received",
+    "assistantId": "priya.raman",
+    "underwriterId": null
+   },
+   "expected": {
+    "action": "request_information",
+    "issueCodes": [
+     "insured_name_mismatch"
+    ],
+    "rulesTriggered": [],
+    "tiv": 7650000,
+    "locationCount": 4,
+    "claimCount": 1,
+    "docClasses": [
+     "application",
+     "schedule_of_values",
+     "loss_run"
+    ],
+    "afterReply": {
+     "action": "quote_review",
+     "issueCodes": [],
+     "rulesTriggered": [],
+     "tiv": 7650000
+    },
+    "facts": {
+     "named_insured": "Marlowe Family Holdings, LLC",
+     "entity_type": "Professional corporation",
+     "year_established": 1998,
+     "naics": "541940",
+     "annual_revenue": 11400000,
+     "annual_payroll": 5200000,
+     "employees": 76,
+     "broker_company": "Kestrel Basin Insurance",
+     "broker_contact": "Wade Hollister",
+     "broker_email": "wade@kestrelbasin.example",
+     "effective_date": "2027-05-01",
+     "expiration_date": "2028-05-01",
+     "property_valuation": "Replacement cost",
+     "property_deductible": 5000,
+     "gl_each_occurrence": 1000000,
+     "gl_general_aggregate": 2000000,
+     "current_carrier": "Pallister Indemnity Company",
+     "declared_tiv": 7650000,
+     "declared_location_count": 4,
+     "application_signed_date": "2026-12-14"
+    }
+   }
+  }
+ },
+ {
+  "id": "senior-authority",
+  "title": "Above standard authority",
+  "description": "A larger schedule that needs a senior underwriter.",
+  "insured": "Pruitt & Sons Outdoor Supply, Inc.",
+  "broker": "Larkspur & Dunn Insurance",
+  "email": {
+   "from": "colleen@larkspurdunn.example",
+   "fromName": "Colleen Dunn",
+   "company": "Larkspur & Dunn Insurance",
+   "subject": "Pruitt & Sons Outdoor Supply - four stores, MT WY ID",
+   "body": "Morning,\n\nFour outdoor stores, family owned, second generation running it now. Billings, Bozeman, Cody and Idaho Falls. $11.3M in total values. Property and GL at 4/15/2027.\n\nEverything you usually ask me for is already in here: application, values, loss runs and the supplement on the gun counter. Gun and ammunition sales are a small part of what they do. Most of the money is in boots, coats and tents.\n\nTwo small losses. The burglary in Billings was clothing. Nobody got near the gun vault.\n\nCole Pruitt would like to keep one policy for all four stores. Please do not quote them separately.\n\nColleen Dunn\nLarkspur & Dunn Insurance\nBillings, Montana\n406-555-0161"
+  },
+  "files": [
+   {
+    "filename": "Pruitt questionnaire signed.pdf",
+    "mime": "application/pdf",
+    "bytes": 5523,
+    "url": "/samples/senior-authority/pruitt-questionnaire-signed.pdf"
+   },
+   {
+    "filename": "Pruitt stores values.xlsx",
+    "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 8527,
+    "url": "/samples/senior-authority/pruitt-stores-values.xlsx"
+   },
+   {
+    "filename": "Pruitt loss runs.pdf",
+    "mime": "application/pdf",
+    "bytes": 3340,
+    "url": "/samples/senior-authority/pruitt-loss-runs.pdf"
+   },
+   {
+    "filename": "Pruitt gun counter supplement.pdf",
+    "mime": "application/pdf",
+    "bytes": 2420,
+    "url": "/samples/senior-authority/pruitt-gun-counter-supplement.pdf"
+   }
+  ],
+  "zipUrl": "/samples/tarnfield-sample-senior-authority.zip",
+  "scenario": {
+   "id": "pruitt-outdoor-supply",
+   "ref": "SUB-10486",
+   "insured": {
+    "legalName": "Pruitt & Sons Outdoor Supply, Inc.",
+    "street": "2700 Rimrock Trade Center Road",
+    "city": "Billings",
+    "state": "MT",
+    "zip": "59102",
+    "entity": "Corporation",
+    "yearEstablished": 1986,
+    "naics": "459110",
+    "industry": "Outdoor and sporting goods retail",
+    "operations": "Four retail stores selling outdoor clothing, footwear, camping, fishing and hunting equipment, with a small online store shipped from Billings.",
+    "revenue": 19800000,
+    "payroll": 3900000,
+    "employees": 112,
+    "contact": "Cole Pruitt",
+    "contactTitle": "Vice President"
+   },
+   "broker": {
+    "company": "Larkspur & Dunn Insurance",
+    "contact": "Colleen Dunn",
+    "email": "colleen@larkspurdunn.example",
+    "city": "Billings, MT"
+   },
+   "coverage": {
+    "lines": [
+     "Commercial Property",
+     "General Liability"
+    ],
+    "effective": "2027-04-15",
+    "expiration": "2028-04-15",
+    "valuation": "Replacement cost",
+    "deductible": 10000,
+    "glOccurrence": 1000000,
+    "glAggregate": 2000000,
+    "currentCarrier": "Wrenfield Mutual Insurance Company"
+   },
+   "locations": [
+    {
+     "name": "Billings store",
+     "street": "2700 Rimrock Trade Center Road",
+     "city": "Billings",
+     "state": "MT",
+     "zip": "59102",
+     "building": 2500000,
+     "contents": 1700000,
+     "businessIncome": 400000,
+     "construction": "Masonry non-combustible",
+     "isoClass": 4,
+     "yearBuilt": 1992,
+     "roofYear": 2014,
+     "stories": 1,
+     "squareFeet": 16500,
+     "occupancy": "Retail store and stockroom",
+     "sprinklers": "Yes",
+     "alarm": "Central station",
+     "floodZone": "X"
+    },
+    {
+     "name": "Bozeman store",
+     "street": "1925 Valley Commons Street",
+     "city": "Bozeman",
+     "state": "MT",
+     "zip": "59718",
+     "building": 1750000,
+     "contents": 1150000,
+     "businessIncome": 300000,
+     "construction": "Masonry non-combustible",
+     "isoClass": 4,
+     "yearBuilt": 2008,
+     "roofYear": 2008,
+     "stories": 1,
+     "squareFeet": 11000,
+     "occupancy": "Retail store",
+     "sprinklers": "Yes",
+     "alarm": "Central station",
+     "floodZone": "X"
+    },
+    {
+     "name": "Cody store",
+     "street": "1340 Sheridan Outfitters Row",
+     "city": "Cody",
+     "state": "WY",
+     "zip": "82414",
+     "building": 1050000,
+     "contents": 700000,
+     "businessIncome": 150000,
+     "construction": "Joisted masonry",
+     "isoClass": 2,
+     "yearBuilt": 1978,
+     "roofYear": 2015,
+     "stories": 1,
+     "squareFeet": 7500,
+     "occupancy": "Retail store",
+     "sprinklers": "No",
+     "alarm": "Central station",
+     "floodZone": "X"
+    },
+    {
+     "name": "Idaho Falls store",
+     "street": "610 Snake River Plaza",
+     "city": "Idaho Falls",
+     "state": "ID",
+     "zip": "83402",
+     "building": 850000,
+     "contents": 620000,
+     "businessIncome": 130000,
+     "construction": "Non-combustible",
+     "isoClass": 3,
+     "yearBuilt": 2002,
+     "roofYear": 2017,
+     "stories": 1,
+     "squareFeet": 6200,
+     "occupancy": "Retail store",
+     "sprinklers": "No",
+     "alarm": "Central station",
+     "floodZone": "X"
+    }
+   ],
+   "email": {
+    "subject": "Pruitt & Sons Outdoor Supply - four stores, MT WY ID",
+    "body": "Morning,\n\nFour outdoor stores, family owned, second generation running it now. Billings, Bozeman, Cody and Idaho Falls. $11.3M in total values. Property and GL at 4/15/2027.\n\nEverything you usually ask me for is already in here: application, values, loss runs and the supplement on the gun counter. Gun and ammunition sales are a small part of what they do. Most of the money is in boots, coats and tents.\n\nTwo small losses. The burglary in Billings was clothing. Nobody got near the gun vault.\n\nCole Pruitt would like to keep one policy for all four stores. Please do not quote them separately.\n\nColleen Dunn\nLarkspur & Dunn Insurance\nBillings, Montana\n406-555-0161"
+   },
+   "application": {
+    "layout": "questionnaire",
+    "filename": "Pruitt questionnaire signed.pdf",
+    "signedDate": "2026-12-18",
+    "signedBy": "Cole Pruitt"
+   },
+   "schedule": {
+    "format": "xlsx",
+    "layout": "standard",
+    "filename": "Pruitt stores values.xlsx"
+   },
+   "lossRuns": [
+    {
+     "carrier": "Wrenfield Mutual Insurance Company",
+     "policyNumber": "WM 55 081934",
+     "from": "2022-04-15",
+     "to": "2027-04-15",
+     "valuation": "2026-12-03",
+     "layout": "statement",
+     "filename": "Pruitt loss runs.pdf",
+     "claims": [
+      {
+       "number": "WM-2312-0087",
+       "date": "2023-12-09",
+       "line": "Property",
+       "description": "Burglary, jackets and display cases, Billings",
+       "paid": 14200,
+       "reserved": 0,
+       "status": "Closed"
+      },
+      {
+       "number": "WM-2503-0141",
+       "date": "2025-03-30",
+       "line": "General Liability",
+       "description": "Customer slip on icy entrance, Bozeman",
+       "paid": 8900,
+       "reserved": 0,
+       "status": "Closed"
+      }
+     ]
+    }
+   ],
+   "supporting": [
+    {
+     "kind": "operations_supplement",
+     "filename": "Pruitt gun counter supplement.pdf",
+     "title": "Firearms and ammunition supplement",
+     "issuer": "Pruitt & Sons Outdoor Supply, Inc.",
+     "date": "2026-12-18",
+     "blocks": [
+      {
+       "type": "paragraph",
+       "text": "Completed by the insured. Federal and state licenses are current for both stores that sell firearms."
+      },
+      {
+       "type": "fields",
+       "rows": [
+        [
+         "Firearms",
+         "Sold at Billings and Bozeman, 11 percent of sales. About 420 on hand, kept in locked racks and a vault"
+        ],
+        [
+         "Ammunition",
+         "Sold at all four stores, 5 percent of sales"
+        ],
+        [
+         "Loading",
+         "Custom ammunition is loaded in the back room at Billings, about 900 rounds a week"
+        ],
+        [
+         "Powder and primers",
+         "Up to 160 pounds of smokeless powder and 90,000 primers stored at Billings"
+        ],
+        [
+         "Shooting range",
+         "None"
+        ]
+       ]
+      },
+      {
+       "type": "paragraph",
+       "text": "The loading bench is staffed by two employees with more than ten years of experience. There have been no incidents."
+      }
+     ]
+    }
+   ],
+   "history": {
+    "received": {
+     "daysAgo": 1,
+     "time": "10:55"
+    },
+    "status": "received",
+    "assistantId": null,
+    "underwriterId": null
+   },
+   "expected": {
+    "action": "consider_decline",
+    "issueCodes": [],
+    "rulesTriggered": [
+     "AE-03"
+    ],
+    "tiv": 11300000,
+    "locationCount": 4,
+    "claimCount": 2,
+    "docClasses": [
+     "application",
+     "schedule_of_values",
+     "loss_run",
+     "supporting"
+    ],
+    "facts": {
+     "named_insured": "Pruitt & Sons Outdoor Supply, Inc.",
+     "entity_type": "Corporation",
+     "year_established": 1986,
+     "naics": "459110",
+     "annual_revenue": 19800000,
+     "annual_payroll": 3900000,
+     "employees": 112,
+     "broker_company": "Larkspur & Dunn Insurance",
+     "broker_contact": "Colleen Dunn",
+     "broker_email": "colleen@larkspurdunn.example",
+     "effective_date": "2027-04-15",
+     "expiration_date": "2028-04-15",
+     "property_valuation": "Replacement cost",
+     "property_deductible": 10000,
+     "gl_each_occurrence": 1000000,
+     "gl_general_aggregate": 2000000,
+     "current_carrier": "Wrenfield Mutual Insurance Company",
+     "declared_tiv": 11300000,
+     "declared_location_count": 4,
+     "application_signed_date": "2026-12-18"
+    }
+   }
+  }
+ },
+ {
+  "id": "scanned-losses",
+  "title": "Scanned loss run, open claim",
+  "description": "The loss run is a scan without a text layer, read with OCR.",
+  "insured": "Copper Bend Plastics, LP",
+  "broker": "Prairie Union Agency",
+  "email": {
+   "from": "devon.santoro@prairieunion.example",
+   "fromName": "Devon Santoro",
+   "company": "Prairie Union Agency",
+   "subject": "Copper Bend Plastics, LP, property and general liability",
+   "body": "Hi,\n\nCopper Bend Plastics, LP is an injection molder based in Youngstown, OH. They asked us to find property and general liability coverage.\n\nAttached are the signed application, the schedule of values, five years of loss runs and the latest fire protection certificate.\n\nYou will see one open claim on the current policy.\n\nThanks,\nDevon Santoro\nPrairie Union Agency, Omaha, NE"
+  },
+  "files": [
+   {
+    "filename": "CopperBendPlastics_Application.pdf",
+    "mime": "application/pdf",
+    "bytes": 6577,
+    "url": "/samples/scanned-losses/copperbendplastics-application.pdf"
+   },
+   {
+    "filename": "CopperBendPlastics_SOV.xlsx",
+    "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 8225,
+    "url": "/samples/scanned-losses/copperbendplastics-sov.xlsx"
+   },
+   {
+    "filename": "CopperBendPlastics_Loss_Run_CallowayMutual.pdf",
+    "mime": "application/pdf",
+    "bytes": 351061,
+    "url": "/samples/scanned-losses/copperbendplastics-loss-run-callowaymutual.pdf",
+    "ocrUrl": "/samples/scanned-losses/copperbendplastics-loss-run-callowaymutual.pdf.ocr.json"
+   },
+   {
+    "filename": "CopperBendPlastics_Fire_Protection.pdf",
+    "mime": "application/pdf",
+    "bytes": 2200,
+    "url": "/samples/scanned-losses/copperbendplastics-fire-protection.pdf"
+   }
+  ],
+  "zipUrl": "/samples/tarnfield-sample-scanned-losses.zip",
+  "scenario": {
+   "id": "copper-bend-plastics-28358",
+   "ref": "SUB-28358",
+   "insured": {
+    "legalName": "Copper Bend Plastics, LP",
+    "street": "5946 Orchard Lane",
+    "city": "Youngstown",
+    "state": "OH",
+    "zip": "44505",
+    "entity": "Limited partnership",
+    "yearEstablished": 1967,
+    "naics": "326199",
+    "industry": "Plastics product manufacturing",
+    "operations": "Injection molds packaging trays and point-of-sale displays from purchased polypropylene and polyethylene pellets in Youngstown and South Bend. 30 presses run on two shifts. No foam is produced.",
+    "revenue": 18700000,
+    "payroll": 4580000,
+    "employees": 80,
+    "contact": "Gloria Chowdhury",
+    "contactTitle": "Chief Financial Officer"
+   },
+   "broker": {
+    "company": "Prairie Union Agency",
+    "contact": "Devon Santoro",
+    "email": "devon.santoro@prairieunion.example",
+    "city": "Omaha, NE"
+   },
+   "coverage": {
+    "lines": [
+     "Commercial Property",
+     "General Liability"
+    ],
+    "effective": "2027-04-15",
+    "expiration": "2028-04-15",
+    "valuation": "Replacement cost",
+    "deductible": 50000,
+    "glOccurrence": 1000000,
+    "glAggregate": 2000000,
+    "currentCarrier": "Calloway Mutual"
+   },
+   "hazards": {
+    "products_critical_use": "No. None of our products are used in aircraft, medical implants, or vehicle braking or steering."
+   },
+   "locations": [
+    {
+     "name": "Youngstown plant",
+     "street": "5946 Orchard Lane",
+     "city": "Youngstown",
+     "state": "OH",
+     "zip": "44505",
+     "building": 3600000,
+     "contents": 2490000,
+     "businessIncome": 1280000,
+     "construction": "Non-combustible",
+     "isoClass": 3,
+     "yearBuilt": 1974,
+     "roofYear": 2020,
+     "stories": 1,
+     "squareFeet": 28100,
+     "occupancy": "Injection molding of plastic goods",
+     "sprinklers": "Yes",
+     "alarm": "Local",
+     "floodZone": "X"
+    },
+    {
+     "name": "South Bend warehouse",
+     "street": "8857 Bellview Road",
+     "city": "South Bend",
+     "state": "IN",
+     "zip": "46601",
+     "building": 2600000,
+     "contents": 1800000,
+     "businessIncome": 620000,
+     "construction": "Masonry non-combustible",
+     "isoClass": 4,
+     "yearBuilt": 1986,
+     "roofYear": 2019,
+     "stories": 1,
+     "squareFeet": 22800,
+     "occupancy": "Resin and finished goods storage",
+     "sprinklers": "Yes",
+     "alarm": "Central station",
+     "floodZone": "X"
+    }
+   ],
+   "email": {
+    "subject": "Copper Bend Plastics, LP, property and general liability",
+    "body": "Hi,\n\nCopper Bend Plastics, LP is an injection molder based in Youngstown, OH. They asked us to find property and general liability coverage.\n\nAttached are the signed application, the schedule of values, five years of loss runs and the latest fire protection certificate.\n\nYou will see one open claim on the current policy.\n\nThanks,\nDevon Santoro\nPrairie Union Agency, Omaha, NE"
+   },
+   "application": {
+    "layout": "tarnfield",
+    "filename": "CopperBendPlastics_Application.pdf",
+    "signedDate": "2026-12-22",
+    "signedBy": "Gloria Chowdhury"
+   },
+   "schedule": {
+    "format": "xlsx",
+    "layout": "standard",
+    "filename": "CopperBendPlastics_SOV.xlsx"
+   },
+   "lossRuns": [
+    {
+     "carrier": "Calloway Mutual",
+     "policyNumber": "CM-280975",
+     "from": "2022-04-15",
+     "to": "2027-04-15",
+     "valuation": "2026-12-09",
+     "claims": [
+      {
+       "number": "CM24-48162",
+       "date": "2024-12-19",
+       "line": "General Liability",
+       "description": "Visitor tripped on a broken curb in the parking lot. Ankle fracture.",
+       "paid": 35250,
+       "reserved": 0,
+       "status": "Closed"
+      },
+      {
+       "number": "CM26-98160",
+       "date": "2026-03-31",
+       "line": "General Liability",
+       "description": "Delivery driver fell on the rear steps. Back injury, represented by an attorney.",
+       "paid": 29300,
+       "reserved": 112500,
+       "status": "Open"
+      }
+     ],
+     "layout": "statement",
+     "filename": "CopperBendPlastics_Loss_Run_CallowayMutual.pdf",
+     "scanned": true
+    }
+   ],
+   "supporting": [
+    {
+     "kind": "protection_certificate",
+     "filename": "CopperBendPlastics_Fire_Protection.pdf",
+     "title": "Certificate of Sprinkler Inspection",
+     "issuer": "Brightline Sprinkler and Alarm",
+     "date": "2026-10-14",
+     "blocks": [
+      {
+       "type": "paragraph",
+       "text": "We inspected and tested the fire protection systems at the property below and found them in working order."
+      },
+      {
+       "type": "fields",
+       "rows": [
+        [
+         "Property",
+         "Youngstown plant, 5946 Orchard Lane, Youngstown, OH 44505"
+        ],
+        [
+         "Automatic sprinklers",
+         "Installed throughout the building"
+        ],
+        [
+         "Fire alarm",
+         "Sounds on site only"
+        ],
+        [
+         "Open deficiencies",
+         "None"
+        ]
+       ]
+      },
+      {
+       "type": "paragraph",
+       "text": "The next inspection is due twelve months after the date of this certificate."
+      }
+     ]
+    }
+   ],
+   "history": {
+    "received": {
+     "daysAgo": 0,
+     "time": "09:00"
+    },
+    "status": "received",
+    "assistantId": null,
+    "underwriterId": null
+   },
+   "reply": {
+    "body": "Hi,\n\nCalloway Mutual sent us the attached status letter for claim CM26-98160.\n\nLet us know if you have questions for the adjuster.\n\nThank you,\nDevon Santoro\nPrairie Union Agency, Omaha, NE",
+    "supporting": [
+     {
+      "kind": "claim_status_letter",
+      "filename": "CopperBendPlastics_Claim_Status.pdf",
+      "title": "Status of claim CM26-98160",
+      "issuer": "Calloway Mutual",
+      "date": "2026-12-30",
+      "blocks": [
+       {
+        "type": "paragraph",
+        "text": "You asked for the status of claim CM26-98160 under policy CM-280975."
+       },
+       {
+        "type": "fields",
+        "rows": [
+         [
+          "Loss",
+          "Delivery driver fell on the rear steps. Back injury, represented by an attorney."
+         ],
+         [
+          "Paid to date",
+          "$29,300"
+         ],
+         [
+          "Reserve",
+          "$112,500"
+         ],
+         [
+          "Status",
+          "Open"
+         ]
+        ]
+       },
+       {
+        "type": "paragraph",
+        "text": "The claimant finished physical therapy and returned to light duty. His attorney sent a demand, and our defense counsel expects to settle within the current reserve at mediation."
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "action": "consider_referral",
+    "issueCodes": [
+     "open_claim",
+     "open_claim_narrative_missing"
+    ],
+    "rulesTriggered": [
+     "AE-02",
+     "LH-05"
+    ],
+    "tiv": 12390000,
+    "locationCount": 2,
+    "claimCount": 2,
+    "facts": {
+     "named_insured": "Copper Bend Plastics, LP",
+     "entity_type": "Limited partnership",
+     "year_established": 1967,
+     "naics": "326199",
+     "annual_revenue": 18700000,
+     "annual_payroll": 4580000,
+     "employees": 80,
+     "broker_company": "Prairie Union Agency",
+     "broker_contact": "Devon Santoro",
+     "broker_email": "devon.santoro@prairieunion.example",
+     "effective_date": "2027-04-15",
+     "expiration_date": "2028-04-15",
+     "property_valuation": "Replacement cost",
+     "property_deductible": 50000,
+     "gl_each_occurrence": 1000000,
+     "gl_general_aggregate": 2000000,
+     "current_carrier": "Calloway Mutual",
+     "declared_tiv": 12390000,
+     "declared_location_count": 2,
+     "application_signed_date": "2026-12-22"
+    },
+    "docClasses": [
+     "application",
+     "schedule_of_values",
+     "loss_run",
+     "supporting"
+    ],
+    "afterReply": {
+     "action": "consider_referral",
+     "issueCodes": [
+      "open_claim"
+     ],
+     "rulesTriggered": [
+      "AE-02",
+      "LH-05"
+     ],
+     "tiv": 12390000
+    }
+   }
+  }
+ }
+]

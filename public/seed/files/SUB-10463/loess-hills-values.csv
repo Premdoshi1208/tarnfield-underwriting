@@ -1,0 +1,8 @@
+Loess Hills Restaurant Supply Co.: property schedule
+Loc,Property Address,Bldg / Site,Use,Const.,Yr Blt,Roof,# Sty,Area (SF),Sprk,Alarm,Dist. to coast (mi),FEMA Zone,Bldg RCV,BPP / Contents,BI & EE,TIV
+1,"2950 River Bluff Avenue, Council Bluffs, IA 51501",Council Bluffs warehouse,"Distribution warehouse, showroom and offices",Masonry non-combustible (ISO 4),2013,2013,1,32000,Y,Central station,,X,3300000,3400000,700000,7400000
+2,"4415 Northeast Trade Court, Des Moines, IA 50313",Des Moines warehouse,Distribution warehouse,Masonry non-combustible (ISO 4),2017,2017,1,18500,Y,Central station,,X,1900000,1800000,400000,4100000
+3,"1720 Guinotte Supply Road, Kansas City, MO 64120",Kansas City cross-dock,Cross-dock and small parts storage,Non-combustible (ISO 3),2006,2016,1,10000,,Central station,,X,1000000,1050000,150000,2200000
+,Total,,,,,,,,,,,,6200000,6250000,1250000,13700000
+
+Synthetic document for demonstration. Not a real submission.

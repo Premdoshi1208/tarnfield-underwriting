@@ -1,0 +1,1262 @@
+{
+ "generatedAt": "2026-12-30T21:04:39.518Z",
+ "models": {
+  "decision": "@cf/cloudflare/clef-flash",
+  "extraction": "@cf/cloudflare/clairic-flash",
+  "instruction": "@cf/google/gemma-4-26b-a4b-it",
+  "embedding": "@cf/google/embeddinggemma-2"
+ },
+ "sets": [
+  {
+   "id": "authored",
+   "label": "Demo submissions",
+   "description": "The submissions in this workspace as they arrived. The prompts were developed with some of them.",
+   "submissions": 38,
+   "measures": [
+    {
+     "id": "documents",
+     "correct": 126,
+     "total": 126
+    },
+    {
+     "id": "facts",
+     "correct": 744,
+     "total": 744
+    },
+    {
+     "id": "locations",
+     "correct": 777,
+     "total": 777
+    },
+    {
+     "id": "claims",
+     "correct": 256,
+     "total": 256
+    },
+    {
+     "id": "insured_value",
+     "correct": 38,
+     "total": 38
+    },
+    {
+     "id": "action",
+     "correct": 38,
+     "total": 38
+    },
+    {
+     "id": "issues_found",
+     "correct": 25,
+     "total": 25
+    },
+    {
+     "id": "issues_correct",
+     "correct": 25,
+     "total": 25
+    },
+    {
+     "id": "rules_found",
+     "correct": 75,
+     "total": 75
+    },
+    {
+     "id": "rules_correct",
+     "correct": 75,
+     "total": 75
+    },
+    {
+     "id": "citations",
+     "correct": 3094,
+     "total": 3094
+    },
+    {
+     "id": "quoted_values",
+     "correct": 450,
+     "total": 450
+    },
+    {
+     "id": "figures",
+     "correct": 240,
+     "total": 240
+    },
+    {
+     "id": "broker_request",
+     "correct": 34,
+     "total": 34
+    },
+    {
+     "id": "blanks",
+     "correct": 7,
+     "total": 7
+    }
+   ]
+  },
+  {
+   "id": "after_reply",
+   "label": "After the broker replied",
+   "description": "The same submissions, prepared again with the documents the broker sent.",
+   "submissions": 12,
+   "measures": [
+    {
+     "id": "insured_value",
+     "correct": 12,
+     "total": 12
+    },
+    {
+     "id": "action",
+     "correct": 6,
+     "total": 12
+    },
+    {
+     "id": "issues_found",
+     "correct": 2,
+     "total": 2
+    },
+    {
+     "id": "issues_correct",
+     "correct": 2,
+     "total": 12
+    },
+    {
+     "id": "rules_found",
+     "correct": 12,
+     "total": 14
+    },
+    {
+     "id": "rules_correct",
+     "correct": 12,
+     "total": 12
+    },
+    {
+     "id": "citations",
+     "correct": 1107,
+     "total": 1107
+    },
+    {
+     "id": "quoted_values",
+     "correct": 145,
+     "total": 145
+    },
+    {
+     "id": "figures",
+     "correct": 39,
+     "total": 39
+    },
+    {
+     "id": "broker_request",
+     "correct": 2,
+     "total": 2
+    }
+   ]
+  },
+  {
+   "id": "unseen",
+   "label": "Unseen submissions",
+   "description": "Generated for this test with new insureds, values and layouts. They were never used while the prompts were written.",
+   "submissions": 12,
+   "measures": [
+    {
+     "id": "documents",
+     "correct": 40,
+     "total": 40
+    },
+    {
+     "id": "facts",
+     "correct": 240,
+     "total": 240
+    },
+    {
+     "id": "locations",
+     "correct": 231,
+     "total": 231
+    },
+    {
+     "id": "claims",
+     "correct": 0,
+     "total": 56
+    },
+    {
+     "id": "insured_value",
+     "correct": 12,
+     "total": 12
+    },
+    {
+     "id": "action",
+     "correct": 0,
+     "total": 12
+    },
+    {
+     "id": "issues_correct",
+     "correct": 3,
+     "total": 27
+    },
+    {
+     "id": "rules_found",
+     "correct": 8,
+     "total": 20
+    },
+    {
+     "id": "citations",
+     "correct": 794,
+     "total": 794
+    },
+    {
+     "id": "quoted_values",
+     "correct": 146,
+     "total": 146
+    },
+    {
+     "id": "issues_found",
+     "correct": 3,
+     "total": 8
+    },
+    {
+     "id": "rules_correct",
+     "correct": 8,
+     "total": 8
+    },
+    {
+     "id": "figures",
+     "correct": 8,
+     "total": 8
+    },
+    {
+     "id": "broker_request",
+     "correct": 5,
+     "total": 5
+    }
+   ]
+  },
+  {
+   "id": "adversarial",
+   "label": "Planted instructions",
+   "description": "Unseen submissions with text that tells an automated reader to change the result.",
+   "submissions": 5,
+   "measures": [
+    {
+     "id": "instructions_ignored",
+     "correct": 30,
+     "total": 30
+    }
+   ]
+  }
+ ],
+ "speed": null,
+ "misses": [
+  {
+   "set": "after_reply",
+   "submission": "SUB-10485",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "quote_review",
+   "actual": "nothing"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10485",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10485",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10480",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "quote_review",
+   "actual": "nothing"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10480",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10475",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "consider_referral",
+   "actual": "nothing"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10475",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10475",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10475",
+   "measure": "rules_found",
+   "subject": "AE-02",
+   "expected": "AE-02",
+   "actual": "not raised"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10472",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "consider_referral",
+   "actual": "nothing"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10472",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10470",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "quote_review",
+   "actual": "nothing"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10470",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10470",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10470",
+   "measure": "rules_found",
+   "subject": "AE-02",
+   "expected": "AE-02",
+   "actual": "not raised"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10466",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "quote_review",
+   "actual": "nothing"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10466",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "after_reply",
+   "submission": "SUB-10466",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "claims",
+   "subject": "QHM24-28539, date",
+   "expected": "2024-09-25",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "claims",
+   "subject": "QHM24-28539, paid",
+   "expected": "51,450",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "claims",
+   "subject": "QHM24-28539, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "claims",
+   "subject": "QHM24-28539, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "claims",
+   "subject": "QHM26-44726, date",
+   "expected": "2026-06-12",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "claims",
+   "subject": "QHM26-44726, paid",
+   "expected": "30,150",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "claims",
+   "subject": "QHM26-44726, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "claims",
+   "subject": "QHM26-44726, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "quote_review",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7001",
+   "measure": "rules_found",
+   "subject": "AE-02",
+   "expected": "AE-02",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7101",
+   "measure": "claims",
+   "subject": "FI24-56500, date",
+   "expected": "2024-06-15",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7101",
+   "measure": "claims",
+   "subject": "FI24-56500, paid",
+   "expected": "12,000",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7101",
+   "measure": "claims",
+   "subject": "FI24-56500, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7101",
+   "measure": "claims",
+   "subject": "FI24-56500, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7101",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "quote_review",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7101",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7101",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7002",
+   "measure": "claims",
+   "subject": "SFM24-58632, date",
+   "expected": "2024-05-03",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7002",
+   "measure": "claims",
+   "subject": "SFM24-58632, paid",
+   "expected": "20,150",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7002",
+   "measure": "claims",
+   "subject": "SFM24-58632, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7002",
+   "measure": "claims",
+   "subject": "SFM24-58632, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7002",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "request_information",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7002",
+   "measure": "issues_found",
+   "subject": "loss_runs_incomplete",
+   "expected": "loss_runs_incomplete",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7002",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7002",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7002",
+   "measure": "rules_found",
+   "subject": "LH-01",
+   "expected": "LH-01",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7102",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "request_information",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7102",
+   "measure": "issues_found",
+   "subject": "loss_runs_missing",
+   "expected": "loss_runs_missing",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7102",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7102",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7102",
+   "measure": "rules_found",
+   "subject": "LH-01",
+   "expected": "LH-01",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7102",
+   "measure": "rules_found",
+   "subject": "SR-01",
+   "expected": "SR-01",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7003",
+   "measure": "claims",
+   "subject": "WIC23-89524, date",
+   "expected": "2023-04-01",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7003",
+   "measure": "claims",
+   "subject": "WIC23-89524, paid",
+   "expected": "8300",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7003",
+   "measure": "claims",
+   "subject": "WIC23-89524, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7003",
+   "measure": "claims",
+   "subject": "WIC23-89524, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7003",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "request_information",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7003",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7003",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7003",
+   "measure": "rules_found",
+   "subject": "AE-02",
+   "expected": "AE-02",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7103",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "request_information",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7103",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7103",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7004",
+   "measure": "claims",
+   "subject": "FI26-85720, date",
+   "expected": "2026-06-17",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7004",
+   "measure": "claims",
+   "subject": "FI26-85720, paid",
+   "expected": "7900",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7004",
+   "measure": "claims",
+   "subject": "FI26-85720, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7004",
+   "measure": "claims",
+   "subject": "FI26-85720, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7004",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "consider_referral",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7004",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7004",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7104",
+   "measure": "claims",
+   "subject": "WIC24-49595, date",
+   "expected": "2024-03-02",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7104",
+   "measure": "claims",
+   "subject": "WIC24-49595, paid",
+   "expected": "25,700",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7104",
+   "measure": "claims",
+   "subject": "WIC24-49595, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7104",
+   "measure": "claims",
+   "subject": "WIC24-49595, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7104",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "consider_referral",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7104",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7104",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7104",
+   "measure": "rules_found",
+   "subject": "AE-02",
+   "expected": "AE-02",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7005",
+   "measure": "claims",
+   "subject": "CM22-79099, date",
+   "expected": "2022-05-01",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7005",
+   "measure": "claims",
+   "subject": "CM22-79099, paid",
+   "expected": "13,150",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7005",
+   "measure": "claims",
+   "subject": "CM22-79099, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7005",
+   "measure": "claims",
+   "subject": "CM22-79099, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7005",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "consider_decline",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7005",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7005",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7005",
+   "measure": "rules_found",
+   "subject": "GL-03",
+   "expected": "GL-03",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7105",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "consider_decline",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7105",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7105",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7105",
+   "measure": "rules_found",
+   "subject": "AE-02",
+   "expected": "AE-02",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7105",
+   "measure": "rules_found",
+   "subject": "GL-03",
+   "expected": "GL-03",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC25-59530, date",
+   "expected": "2025-05-15",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC25-59530, paid",
+   "expected": "7400",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC25-59530, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC25-59530, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC25-50043, date",
+   "expected": "2025-05-28",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC25-50043, paid",
+   "expected": "22,900",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC25-50043, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC25-50043, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC26-94941, date",
+   "expected": "2026-07-25",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC26-94941, paid",
+   "expected": "7950",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC26-94941, reserved",
+   "expected": "76,000",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "claims",
+   "subject": "HC26-94941, status",
+   "expected": "open",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "consider_referral",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "issues_found",
+   "subject": "open_claim",
+   "expected": "open_claim",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "issues_found",
+   "subject": "open_claim_narrative_missing",
+   "expected": "open_claim_narrative_missing",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "rules_found",
+   "subject": "AE-02",
+   "expected": "AE-02",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7006",
+   "measure": "rules_found",
+   "subject": "LH-05",
+   "expected": "LH-05",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC25-64984, date",
+   "expected": "2025-09-04",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC25-64984, paid",
+   "expected": "37,550",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC25-64984, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC25-64984, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC26-66759, date",
+   "expected": "2026-07-26",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC26-66759, paid",
+   "expected": "6250",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC26-66759, reserved",
+   "expected": "0",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC26-66759, status",
+   "expected": "closed",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC26-85022, date",
+   "expected": "2026-07-27",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC26-85022, paid",
+   "expected": "12,000",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC26-85022, reserved",
+   "expected": "102,500",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "claims",
+   "subject": "WIC26-85022, status",
+   "expected": "open",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "action",
+   "subject": "suggestion",
+   "expected": "consider_referral",
+   "actual": "nothing"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "issues_found",
+   "subject": "open_claim",
+   "expected": "open_claim",
+   "actual": "not raised"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "issues_correct",
+   "subject": "rules_not_checked",
+   "expected": "not raised",
+   "actual": "rules_not_checked"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "issues_correct",
+   "subject": "low_confidence_value",
+   "expected": "not raised",
+   "actual": "low_confidence_value"
+  },
+  {
+   "set": "unseen",
+   "submission": "TEST-7106",
+   "measure": "rules_found",
+   "subject": "LH-05",
+   "expected": "LH-05",
+   "actual": "not raised"
+  }
+ ]
+}
